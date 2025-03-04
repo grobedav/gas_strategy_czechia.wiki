@@ -1,4 +1,4 @@
-Ano, převedu tento výstup do češtiny. Počkejte prosím, než jej zpracujeme.
+
 
 ### **Přehled sektoru zemního plynu v České republice**  
 
