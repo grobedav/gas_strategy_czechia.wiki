@@ -16,7 +16,7 @@ Pro minimalizaci úniků vodíku v potrubních systémech lze implementovat nás
 
 - **Výběr vhodných materiálů**: Použití materiálů odolných vůči vodíkové křehkosti, jako jsou určité slitiny oceli nebo kompozitní materiály, může snížit riziko degradace potrubí. 
 
-- **Pokročilé detekční systémy**: Implementace specializovaných senzorů schopných detekovat úniky vodíku je nezbytná, protože tradiční monitorovací systémy nemusí být dostatečně citlivé. Moderní technologie umožňují včasnou detekci a reakci na úniky. citeturn0search1
+- **Pokročilé detekční systémy**: Implementace specializovaných senzorů schopných detekovat úniky vodíku je nezbytná, protože tradiční monitorovací systémy nemusí být dostatečně citlivé. Moderní technologie umožňují včasnou detekci a reakci na úniky. 
 
 - **Přizpůsobení stávající infrastruktury**: Přestavba existujících plynovodů pro přepravu vodíku může být nákladově efektivní, ale vyžaduje řešení kompatibility materiálů a bezpečnostních standardů. Studie naznačují, že německá plynárenská infrastruktura je do značné míry vhodná pro přepravu vodíku, což by mohlo sloužit jako model pro jiné země. 
 
